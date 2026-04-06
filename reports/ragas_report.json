@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-04-06T14:19:25.556927",
+  "question": "Give me count of surgeons",
+  "answer": "There are 62 performing surgeons currently registered in the system.",
+  "ground_truth": "There are 62 performing surgeons currently registered in the system.",
+  "context_used": "There are 62 performing surgeons currently registered in the system.",
+  "scores": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.6603010290249975,
+    "context_recall": 1.0,
+    "context_precision": 0.9999999999
+  },
+  "average": 0.9150752572312494
+}

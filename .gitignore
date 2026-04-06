@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Auto-generated output folders
+screenshots/
+# Keep reports folder but ignore log (can be large)
+reports/ragas_eval.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+# OS files
+.DS_Store
+Thumbs.db

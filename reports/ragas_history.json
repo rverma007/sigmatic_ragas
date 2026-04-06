@@ -1,0 +1,139 @@
+[
+  {
+    "timestamp": "2026-03-29T23:27:28.492204",
+    "question": "Give me count of surgeons",
+    "answer": "Template\tDescription\tCategory\n\n\nWhat have we ordered recently?\n\n\t\n\nShow our most recent purchase orders, including vendor, items, quantities, and status.\n\n\t\nSupply Chain\n\n\n\nWhich vendors are we buying the most from?\n\n\t\n\nShow our highest volume implant vendors and total purchasing by vendor.\n\n\t\nSupply Chain\n\n\n\nWhat is our current inventory position?\n\n\t\n\nShow current stock levels across implants and key supplies, including items running low.\n\n\t\nSupply Chain\n\n\n\nWhere do we have savings opportunities?\n\n\t\n\nIdentify implants, supplies, or vendors with cost variation or margin impact.\n\n\t\nSupply Chain",
+    "ground_truth": "The total number of surgeons registered in the system.",
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.1298926517449203,
+      "context_recall": 0.0,
+      "context_precision": 0.0
+    },
+    "average": 0.2824731629362301
+  },
+  {
+    "timestamp": "2026-03-29T23:39:45.080860",
+    "question": "Give me count of surgeons",
+    "answer": "Template\tDescription\tCategory\n\n\nWhat have we ordered recently?\n\n\t\n\nShow our most recent purchase orders, including vendor, items, quantities, and status.\n\n\t\nSupply Chain\n\n\n\nWhich vendors are we buying the most from?\n\n\t\n\nShow our highest volume implant vendors and total purchasing by vendor.\n\n\t\nSupply Chain\n\n\n\nWhat is our current inventory position?\n\n\t\n\nShow current stock levels across implants and key supplies, including items running low.\n\n\t\nSupply Chain\n\n\n\nWhere do we have savings opportunities?\n\n\t\n\nIdentify implants, supplies, or vendors with cost variation or margin impact.\n\n\t\nSupply Chain",
+    "ground_truth": "The total number of surgeons registered in the system.",
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.1299370848011852,
+      "context_recall": 0.0,
+      "context_precision": 0.0
+    },
+    "average": 0.2824842712002963
+  },
+  {
+    "timestamp": "2026-03-30T00:13:23.969212",
+    "question": "Give me count of surgeons",
+    "answer": "03-30-2026 12:12 AM\nTU\nThere are 62 performing surgeons currently registered in the system.\n03-30-2026 12:12 AM",
+    "ground_truth": "The total number of surgeons registered in the system.",
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6603010290249975,
+      "context_recall": 0.0,
+      "context_precision": 0.0
+    },
+    "average": 0.4150752572562494
+  },
+  {
+    "timestamp": "2026-03-30T00:29:09.680084",
+    "question": "Give me count of surgeons",
+    "answer": "Thinking...",
+    "ground_truth": "The total number of surgeons registered in the system is 62.",
+    "context_used": "The total number of surgeons registered in the system is 62.",
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999
+    },
+    "average": 0.499999999975
+  },
+  {
+    "timestamp": "2026-03-30T00:36:30.566963",
+    "question": "Give me count of surgeons",
+    "answer": "There are 62 performing surgeons currently registered in the system.",
+    "ground_truth": "The total number of surgeons registered in the system is 62.",
+    "context_used": "The total number of surgeons registered in the system is 62.",
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.6603010290249975,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999
+    },
+    "average": 0.6650752572312494
+  },
+  {
+    "timestamp": "2026-03-30T11:56:16.773089",
+    "question": "Give me count of surgeons",
+    "answer": "There are 62 performing surgeons currently registered in the system.",
+    "ground_truth": "The total number of surgeons registered in the system is 62.",
+    "context_used": "The total number of surgeons registered in the system is 62.",
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.6603055074692107,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999
+    },
+    "average": 0.6650763768423027
+  },
+  {
+    "timestamp": "2026-03-30T14:47:53.238577",
+    "question": "Give me count of surgeons",
+    "answer": "Smart Assistance",
+    "ground_truth": "The total number of surgeons registered in the system is 62.",
+    "context_used": "The total number of surgeons registered in the system is 62.",
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.06545040718916034,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999
+    },
+    "average": 0.5163626017722901
+  },
+  {
+    "timestamp": "2026-03-30T14:55:53.816341",
+    "question": "Give me count of surgeons",
+    "answer": "There are 62 performing surgeons currently registered in the system.",
+    "ground_truth": "The total number of surgeons registered in the system is 62.",
+    "context_used": "The total number of surgeons registered in the system is 62.",
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.6603010290249975,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999
+    },
+    "average": 0.6650752572312494
+  },
+  {
+    "timestamp": "2026-03-31T11:51:08.457765",
+    "question": "Give me count of surgeons",
+    "answer": "There are 62 performing surgeons currently registered in the system.",
+    "ground_truth": "There are 62 performing surgeons currently registered in the system.",
+    "context_used": "There are 62 performing surgeons currently registered in the system.",
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6603010290249975,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999
+    },
+    "average": 0.9150752572312494
+  },
+  {
+    "timestamp": "2026-04-06T11:20:55.856005",
+    "question": "Give me count of surgeons",
+    "answer": "There are 62 performing surgeons currently registered in the system.",
+    "ground_truth": "There are 62 performing surgeons currently registered in the system.",
+    "context_used": "There are 62 performing surgeons currently registered in the system.",
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6602834008898172,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999
+    },
+    "average": 0.9150708501974543
+  }
+]
